@@ -17,9 +17,6 @@ A company receives ~75 social-security payment PDFs (PILA) every month from its 
 **🏢 Buen Paso HQ: my AI company office**
 A local web app where 10 Claude agents work as employees, each one a pixel character on its own floor (finance, career, content, study, operations). I click a task, the agent runs it in the background and reports back on Telegram. Agents prepare real work and wait for my approval before anything goes out.
 
-**🤖 Jarvis: my personal assistant**
-Started as a local experiment that didn't work (lesson learned), became a cloud agent that reads my Gmail and Calendar and sends me a daily briefing on Telegram, and keeps growing one connection at a time.
-
 **🧠 A second brain with AI search**
 My notes, goals, projects and decisions turned into a knowledge graph plus a semantic search (RAG) that every agent queries before answering, with an evaluation set to measure whether it finds the right note.
 
