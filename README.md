@@ -1,4 +1,4 @@
-## Hi, I'm Rafael (Rafa) 👋
+## Hi, I'm Rafa👋
 
 I'm not a developer by training. I spent 6+ years on the operations side of customer experience: training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team.
 
