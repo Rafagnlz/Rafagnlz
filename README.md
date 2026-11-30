@@ -6,16 +6,13 @@ That work taught me the one thing I bring to AI: **I know where processes break*
 
 ### 🧭 How I got here
 
-In September 2025 my role at Stanley Black & Decker was eliminated in a restructuring. Instead of only waiting for the next job, I started learning AI the only way I know: by building. Installing tools, breaking them, reading the error, trying again.
+In September 2025 I let go of an amazing career-prospect job at Stanley Black & Decker. Instead of only waiting for the next job, I started learning AI the only way I know: by building. Installing tools, breaking them, reading the error, trying again. Today I believe we're living a decisive moment in history, the AI era, and I want to be building in it, not watching it. My goal is to become an AI engineer. My first "company" is myself: I built a team of AI agents that help me study, plan, manage my money, search for jobs and create content. Every bug we fix becomes a lesson I write down, so I learn the engineering behind it, not just the fix.
 
-Today I believe we're living a decisive moment in history, the AI era, and I want to be building in it, not watching it. My goal is to become an AI engineer. My first "company" is myself: I built a team of AI agents that help me study, plan, manage my money, search for jobs and create content. Every bug we fix becomes a lesson I write down, so I learn the engineering behind it, not just the fix.
-
-My design rule, learned from years in operations: **AI reads, rules decide, a human approves.**
 
 ### 🛠️ What I've built
 
 **🔎 Inspector Pila** · *Hackathon project, Estud-IA (EAFIT), November 2026*
-A company receives ~75 social-security payment PDFs (PILA) every month from its contractors. HR checks each one by hand and Accounting opens the same PDFs again to type the numbers in. Our team built a validator that reads each PDF once, checks the contribution against the contractor's fees, and serves both areas. I built the app's interface and its event-driven demo: a simulated mailbox where each incoming email is processed automatically by the real validation engine. We pitched it live to the client on November 28.
+A company receives ~75 social-security payment PDFs (PILA) every month from its contractors. HR checks each one by hand and Accounting opens the same PDFs again to type the numbers in. Our team built a validator that reads each PDF once, checks the contribution against the contractor's fees, and serves both areas. Me and my team built the complete agent's  fullstack, includeing code, interface,  workflows, rules, use of different tools integrated to this agent and its event-driven demo: a simulated mailbox where each incoming email is processed automatically by the real validation engine. We pitched it live on November 28.
 
 **🏢 Buen Paso HQ: my AI company office**
 A local web app where 10 Claude agents work as employees, each one a pixel character on its own floor (finance, career, content, study, operations). I click a task, the agent runs it in the background and reports back on Telegram. Agents prepare real work and wait for my approval before anything goes out.
@@ -26,17 +23,11 @@ Started as a local experiment that didn't work (lesson learned), became a cloud 
 **🧠 A second brain with AI search**
 My notes, goals, projects and decisions turned into a knowledge graph plus a semantic search (RAG) that every agent queries before answering, with an evaluation set to measure whether it finds the right note.
 
-**☁️ Grokbot: a cloud employee**
-An autonomous agent that works on its own Git branches while I sleep and leaves a report. Its code is merged only after I review it like a pull request.
-
 **🎬 Content Engine**
 An AI pipeline that researches, writes, produces, publishes and measures short AI news videos in Spanish and English.
 
 ### 📚 Concepts I've learned by breaking things
 `observability & tracing` · `evals` · `RAG & embeddings` · `idempotency` · `event-driven design` · `human-in-the-loop` · `silent failures` · `latency vs cost`
-
-### 🧰 Tools
-`Claude` · `Claude Code` · `Python` · `Streamlit` · `n8n` · `Git & GitHub` · `Telegram bots` · `Salesforce` · `Zendesk` · `HubSpot` · `Jira` · `Excel` · `Power BI` · `Looker Studio`
 
 ### 🎓 Certificates
 Anthropic: Claude 101 · Claude Code 101 · AI Fluency Framework & Foundations · Coursera: HubSpot CRM and ticketing · Marketing Automation (UCO) · B.A. in Modern Languages (ECCI)
