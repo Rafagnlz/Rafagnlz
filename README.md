@@ -1,7 +1,5 @@
 ## Hi, I'm Rafael (Rafa) 👋
 
-**From the customer-service floor to building AI systems.** Medellín, Colombia.
-
 I'm not a developer by training. I spent 6+ years on the operations side of customer experience: solving escalations that reached the CEO's desk, training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team.
 
 That work taught me the one thing I bring to AI: **I know where processes break**, because I spent years fixing them by hand.
