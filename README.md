@@ -2,12 +2,9 @@
 
 **I build AI agents, retrieval (RAG) systems and automations**, with 6+ years of CX and BPO operations behind me. Medellín, Colombia.
 
-I spent 6+ years on the operations side of customer experience: training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team.
-
-That work taught me the one thing I bring to AI: **I know where processes break**, because I spent years fixing them by hand. Now I design the systems that fix them automatically.
+I spent 6+ years on the operations side of customer experience: training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team. That work taught me the one thing I bring to AI: **I know where processes break**, because I spent years fixing them by hand. Now I design the systems that fix them automatically.
 
 ### 🧭 How I got here
-
 In September 2025 I let go of a job with great career prospects at Stanley Black & Decker. Instead of only waiting for the next job, I started learning AI the way I learn best: by building. Installing tools, breaking them, reading the error, trying again. Today I believe we're living a decisive moment in history, the AI era, and I want to be building in it, not watching it. My goal is to become an AI engineer.
 
 My first "company" is myself: I built a team of AI agents that help me study, plan, manage my money, search for jobs and create content. Every bug we fix becomes a written lesson (symptom, root cause, fix and the industry concept behind it), so I learn the engineering, not just the fix.
@@ -59,25 +56,17 @@ An AI pipeline that researches, writes, produces, publishes and measures short A
 - **AI & agents:** Claude, Claude Code (headless agents, subagents, skills, hooks), MCP, LangGraph, Opik, Whisper speech-to-text
 - **Languages & frameworks:** Python, Streamlit, HTML/JavaScript, NumPy
 - **Automation & integrations:** n8n, Power Automate, Telegram Bot API, Google Apps Script, Instagram Graph API
-- **Data & BI:** Power BI, Looker Studio, Excel (advanced formulas)
 - **Dev tools:** Git & GitHub, uv, D2 architecture diagrams
-- **Business platforms:** Salesforce, Zendesk, HubSpot, Jira
 
-### 🎓 Education & certifications
-- **B.A. in Modern Languages** (Business Administration & Communication), Universidad ECCI, 2022
-- **Data-Driven Decision Making Specialization**, University at Buffalo, 2023
-- **Data Analysis with Power BI**, CESDE, 2024
-- **Data Visualization for Business Intelligence**, Platzi, 2023
-- **Pedagogy for Professionals Diploma**, Universidad ECCI, 2023
+### 🎓 Tech Education & certifications
 - **Marketing Automation**, Universidad Católica de Oriente, 2025
 - **Anthropic:** Claude 101 · Claude Code 101 · AI Fluency Framework & Foundations, 2026
-- **Coursera:** Introduction to CRM with HubSpot · Working with a Ticketing System, 2026
-- **LinkedIn Learning:** Customer Success engagement evaluation · Leading with confidence, 2024
 
 ### 📖 Currently studying
 - **Estud-IA AI program**, EAFIT (2026–2027)
 - **Python and AI** coursework (Platzi, Daxus)
 - Reading *AI Engineering* by Chip Huyen
+- Machine Learning
 
 ### 🌎 Languages
 Spanish (native) · English (C1) · French (B2)
