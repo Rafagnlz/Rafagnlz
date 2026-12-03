@@ -2,12 +2,12 @@
 
 **I build AI agents, retrieval (RAG) systems and automations**, with 6+ years of CX and BPO operations behind me. Medellín, Colombia.
 
-I spent 6+ years on the operations side of customer experience: training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team. That work taught me the one thing I bring to AI: **I know where processes break**, because I spent years fixing them by hand. Now I design the systems that fix them automatically.
+I spent 6+ years on the operations side of customer experience: training and coaching agents, managing BPO partners across Colombia, the Philippines and the United States, running weekly and monthly business reviews, writing the SOPs that kept everyone aligned, and leading a 10-agent sales team. That work taught me the one thing I bring to AI: **I know where processes break**, because I spent years fixing them by hand. Now I design the systems to fix them automatically.
 
 ### 🧭 How I got here
-In September 2025 I had to make the decision of letting go a great job with fantastic career-grwth prospect at Stanley Black & Decker. Instead of only waiting for the next job, I started learning AI the way I learn best: by building. Installing tools, breaking them, reading the error, trying again. Today I believe we're living a decisive moment in history, the AI era, and I want to be building in it, not watching it. My goal is to become an AI engineer.
+In September 2025 I had to make the decision of letting go a great job with fantastic career-grwth prospect at Stanley Black & Decker. It was a rough time so I started learning AI the way I learn best: by building. Installing tools, breaking them, reading the error, trying again. Today I believe we're living a decisive moment in history, the AI era, and I want to be building in it, not watching it. My goal is to become an AI engineer.
 
-My first "company" is myself: I built a team of AI agents that help me study, plan, manage my money, search for jobs and create content. Every bug we fix becomes a written lesson (symptom, root cause, fix and the industry concept behind it), so I learn the engineering, not just the fix.
+My first "company" is myself: I built a team of AI agents that help me study, plan, manage my money, search for jobs and create content. Every bug I fix becomes a written lesson (symptom, root cause, fix and the industry concept behind it), so I learn the engineering, not just the fix.
 
 My design rule, from years in operations: **AI reads, rules decide, a human approves.**
 
@@ -22,8 +22,6 @@ A company receives ~75 social-security payment PDFs (PILA) every month from its 
 - **Idempotent processing:** the same file processed twice gives the same result, so retries are safe.
 - **Producer/consumer contract:** the demo simulates only the email producer, writing the exact contract the real Microsoft 365 flow will write, so swapping in the real integration changes nothing downstream.
 - **Stack:** `Python` · `Streamlit` · `Claude` · `PDF parsing` · `rules engine` · `Microsoft 365 / Power Automate` · `Remotion`
-
-**My part:**
 - **The web interface:** one view per area (Management, HR, Accounting), live arrivals, and one-click approval of the drafted emails.
 - **AI reading for unknown formats:** when a PDF comes in a layout the rules can't read, Claude reads it and explains it in plain language, using a copy with the personal data masked. The analyst approves, and the deterministic rules still decide the status and the amounts.
 - **Self-correcting template proposals:** Claude then proposes a reusable template for that format. It is tested field by field against the approved case (that test caught a real gap: the identity number was missing) and goes to IT to activate.
