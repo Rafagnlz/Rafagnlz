@@ -21,7 +21,14 @@ A company receives ~75 social-security payment PDFs (PILA) every month from its 
 - **Event-driven design:** an incoming email drops the PDF + a JSON metadata file into a folder; a watcher picks up whatever is new and runs the validation engine.
 - **Idempotent processing:** the same file processed twice gives the same result, so retries are safe.
 - **Producer/consumer contract:** the demo simulates only the email producer, writing the exact contract the real Microsoft 365 flow will write, so swapping in the real integration changes nothing downstream.
-- **Stack:** `Python` · `Streamlit` · `PDF parsing` · `rules engine` · `Microsoft 365 / Power Automate`
+- **Stack:** `Python` · `Streamlit` · `Claude` · `PDF parsing` · `rules engine` · `Microsoft 365 / Power Automate` · `Remotion`
+
+**My part:**
+- **The web interface:** one view per area (Management, HR, Accounting), live arrivals, and one-click approval of the drafted emails.
+- **AI reading for unknown formats:** when a PDF comes in a layout the rules can't read, Claude reads it and explains it in plain language, using a copy with the personal data masked. The analyst approves, and the deterministic rules still decide the status and the amounts.
+- **Self-correcting template proposals:** Claude then proposes a reusable template for that format. It is tested field by field against the approved case (that test caught a real gap: the identity number was missing) and goes to IT to activate.
+- **The demo video:** narrated, subtitled and animated with code (Remotion + TTS).
+- 👉 [See my pull request: interface + demo video](https://github.com/felipegarcian/validador-ss/pull/7)
 
 #### 🏢 Buen Paso HQ · *multi-agent AI office*
 A local web app where 10 Claude agents work as employees in departments (finance, career, content, study, operations), each one a pixel character on its own floor.
