@@ -58,7 +58,8 @@ An AI pipeline that researches, writes, produces, publishes and measures short A
 `multi-agent orchestration` · `RAG & embeddings` · `retrieval evals` · `observability & tracing` · `idempotency` · `event-driven design` · `human-in-the-loop` · `MCP` · `concurrency & locking` · `silent-failure detection` · `latency vs cost trade-offs`
 
 ### 🧰 Tech stack
-- **AI & agents:** Claude, Claude Code (headless agents, subagents, skills, hooks), MCP, LangGraph, Opik, Whisper speech-to-text
+- **AI & agents:** Claude, Claude Code (headless agents, subagents, skills, hooks), MCP, Whisper speech-to-text
+- **Explored:** LangGraph, Opik (hands-on with an open-source job agent)
 - **Languages & frameworks:** Python, Streamlit, HTML/JavaScript, NumPy
 - **Automation & integrations:** n8n, Power Automate, Telegram Bot API, Google Apps Script, Instagram Graph API
 - **Dev tools:** Git & GitHub, uv, D2 architecture diagrams
@@ -68,10 +69,9 @@ An AI pipeline that researches, writes, produces, publishes and measures short A
 - **Anthropic:** Claude 101 · Claude Code 101 · AI Fluency Framework & Foundations, 2026
 
 ### 📖 Currently studying
-- **Estud-IA AI program**, EAFIT (2026–2027)
+- **Estud-IA AI program**, EAFIT (Nov–Dec 2026)
 - **Python and AI** coursework (Platzi, Daxus)
 - Reading *AI Engineering* by Chip Huyen
-- Machine Learning
 
 ### 🌎 Languages
 Spanish (native) · English (C1) · French (B2)
